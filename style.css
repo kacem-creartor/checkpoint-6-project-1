@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+    background-color: bisque;
+}
+.container{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 100px;
+}
+#colorbox{
+background-color: aqua;
+    height: 25vh;
+    width: 25%;
+    margin: auto;
+}
+#buttonstyle {
+    margin-top: 25px;
+    padding: 25px;
+    font-size: 18px;
+}
